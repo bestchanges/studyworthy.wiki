@@ -14,6 +14,8 @@
   - Slug - слаг курса по умолчанию (downcase title with dashes instead of spaces and specials)
   - Курс состоит из Section
 * Section - это тематика, содержащая в себе один или несколько юнитов
+  - Name
+  - Course - ref to Course
 * Unit - это единица обучения, предназначенная для освоения студентами за один промежуток времени.
   - number (str)
   - Section - ссылка на секцию
