@@ -5,10 +5,15 @@
 * Course
 Курс это совокупность учебных материалов по определенной теме.
 Курс состоит из Units. Каждый Unit - это единица обучения, предназначенная для освоения студентами за один промежуток времени.
-* Study Iteration/Stream/Group ?
-Поток процесса изучения определенного Course определенной группой участников (Participant).
-Для него определены время начала и окончания.
+* Study - процесс изучения определенного Course определенной группой участников (Participant).
+  - время начала
+  - статус (Planned, In progress, Finished, Cancelled)
 * Participant
-участник обучения в Iteration. Имеет роль Student, Trainer, Admin
+участник обучения в Study. 
+  - роль Student, Trainer, Admin
+  - Связан с User
+  - статус (Possible, Active, Lost)
+  - Score (int)
+* Application Form - заявка пользователя на участие в Study
 * User
 зарегистрированный в системе пользователь.
