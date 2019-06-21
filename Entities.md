@@ -2,9 +2,25 @@
 категория - объединение похожих курсов.
 Категории могут быть вложенными.
 Курс может находиться в нескольких категориях.
+  - parent - reference to parent Category
+  - name
 * Course
 Курс это совокупность учебных материалов по определенной теме.
-Курс состоит из Units. Каждый Unit - это единица обучения, предназначенная для освоения студентами за один промежуток времени.
+  - Title
+  - Author - ссылка на Author
+  - State - enum (Draft, Active, Archived)
+  - Short description
+  - Long description
+  - Slug - слаг курса по умолчанию (downcase title with dashes instead of spaces and specials)
+  - Курс состоит из Section
+* Section - это тематика, содержащая в себе один или несколько юнитов
+* Unit - это единица обучения, предназначенная для освоения студентами за один промежуток времени.
+  - number (str)
+  - Section - ссылка на секцию
+  - title
+* Author
+  - User ссылка на пользователя
+  - Bio
 * Study - процесс изучения определенного Course определенной группой участников (Participant).
   - время начала
   - статус (Planned, In progress, Finished, Cancelled)
