@@ -10,6 +10,7 @@
   - статус (Planned, In progress, Finished, Cancelled)
 * Participant
 участник обучения в Study. 
+  - nickname (по умолчанию - имя_фамилия) - уникальный в пределах Study
   - роль Student, Trainer, Admin
   - Связан с User
   - статус (Possible, Active, Lost)
@@ -17,3 +18,13 @@
 * Application Form - заявка пользователя на участие в Study
 * User
 зарегистрированный в системе пользователь.
+  - имя
+  - фамилия
+  - страна
+  - город
+  - язык
+  - скайп
+  - google account
+  - github account
+  - email
+  - phone
