@@ -3,6 +3,7 @@
 
 - / - стартовая страница
 - /courses/ - каталог курсов
+- /category/[category slug] - список курсов в категории
 - /courses/[course slug] - информация о курсе
 - /study/[study code] - учебный процесс по курсу
 - /study/[study code]/[unit number] - просмотр юнита
