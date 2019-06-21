@@ -3,9 +3,9 @@
 
 - / - стартовая страница
 - /courses/ - каталог курсов
-- /courses/<course slug> - информация о курсе
-- /study/<study code> - учебный процесс по курсу
-- /study/<study code>/<unit number> - просмотр юнита
+- /courses/[course slug] - информация о курсе
+- /study/[study code] - учебный процесс по курсу
+- /study/[study code]/[unit number] - просмотр юнита
 - /user - личный кабинет пользователя
 - /user/study - текущие учебные процессы студента
 - /user/settings - 
@@ -17,9 +17,11 @@
 - /courses - список курсов
 - /courses/add - добавление курса
 - /study - список учебных процессов
-- /study/<study code> - управление учебным процессом
-- /users - список пользователей
+- /study/[study code] - управление учебным процессом
 
 # admin
 
 администрирование сервиса
+- /users
+- /courses
+- /categories
